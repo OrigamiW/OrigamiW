@@ -18,7 +18,7 @@ I built a Unity game that adjusts its sound, visuals and pacing in response to w
 
 How does the choice of training pairs affect what a generative model learns? I tested random pairing, Hungarian assignment and Sinkhorn sampling. On Two Moons, optimal transport reduced the mean squared distance between paired points by **84.9%**.
 
-[![Gaussian noise, generated samples from two pairing methods, and the Two Moons target distribution](https://raw.githubusercontent.com/OrigamiW/flow-matching/main/results/two_moons.png)](https://github.com/OrigamiW/flow-matching#two-moons)
+[![Gaussian noise, generated samples from two pairing methods, and the Two Moons target distribution](assets/two_moons.png)](https://github.com/OrigamiW/flow-matching#two-moons)
 
 ## [Publications and research contributions](https://github.com/OrigamiW/OrigamiW/blob/main/projects/affective-computing.md)
 

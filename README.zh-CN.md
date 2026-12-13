@@ -2,7 +2,7 @@
 
 我在威斯康星大学麦迪逊分校攻读统计学硕士，研究如何从生理信号中估计人的状态，并把估计结果用于实时反馈。目前也在探索神经信号解码和时间序列生成模型。
 
-[LinkedIn](https://www.linkedin.com/in/yongrun-huang-39934744b/) · [ORCID](https://orcid.org/0009-0008-1325-4954) · [English](https://github.com/OrigamiW)
+[LinkedIn](https://www.linkedin.com/in/yongrun-huang-39934744b/) · [ORCID](https://orcid.org/0009-0008-1325-4954) · [English](README.md)
 
 ## 代表项目
 
@@ -18,7 +18,7 @@
 
 我研究了噪声与训练样本的配对方式如何影响生成模型的学习。在 Two Moons 实验中，批内最优传输将配对点的平均平方距离从 3.136 降到 0.475。MNIST 实验记录了随机配对、匈牙利算法和 Sinkhorn 采样各训练一万步后的生成样本、训练损失与耗时。
 
-[![从左到右为初始噪声、随机配对生成结果、批内最优传输生成结果和目标数据](https://raw.githubusercontent.com/OrigamiW/flow-matching/main/results/two_moons.png)](https://github.com/OrigamiW/flow-matching#two-moons)
+[![从左到右为初始噪声、随机配对生成结果、批内最优传输生成结果和目标数据](assets/two_moons.png)](https://github.com/OrigamiW/flow-matching#two-moons)
 
 ## [论文与研究分工](projects/affective-computing.md)
 

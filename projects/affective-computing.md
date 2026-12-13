@@ -1,4 +1,4 @@
-[← Yongrun Huang](https://github.com/OrigamiW)
+[← Yongrun Huang](../README.md)
 
 # Emotion recognition across physiological signals and text
 
