@@ -1,4 +1,4 @@
-[← Yongrun Huang](../README.md)
+[← Yongrun Huang](../README.md) · [Simplified Chinese](affective-computing.zh-CN.md)
 
 # Emotion recognition across physiological signals and text
 

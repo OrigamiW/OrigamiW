@@ -1,4 +1,4 @@
-[← Yongrun Huang](../README.md)
+[← Yongrun Huang](../README.md) · [Simplified Chinese](steadystrike.zh-CN.md)
 
 # SteadyStrike
 

@@ -1,4 +1,4 @@
-[← Yongrun Huang](../README.md)
+[← Yongrun Huang](../README.md) · [Simplified Chinese](dose-i.zh-CN.md)
 
 # DOSE-I · Forecasting patient responsiveness
 

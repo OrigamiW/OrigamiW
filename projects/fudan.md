@@ -1,4 +1,4 @@
-[← Yongrun Huang](../README.md)
+[← Yongrun Huang](../README.md) · [Simplified Chinese](fudan.zh-CN.md)
 
 # Prioritizing genetic variants for research review
 
