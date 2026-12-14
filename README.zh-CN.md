@@ -30,6 +30,7 @@
 
 ## 工程与算法
 
-- **[BizTrack](https://github.com/OrigamiW/biztrack)** · 在团队项目中实现商品与订单关联，修正仪表盘的销售额计算，加入键盘操作与回归测试。
-- **格筛算法** · 分析 Python 和 C++ 实现的性能，研究用强化学习优化搜索。在 50 维实验中，搜索步数减少了 17%，每轮耗时减少了 13%。
-- **在线阅读追踪系统** · 基于 Spring Boot 和 MySQL，支持 JWT 身份验证、权限控制和活动日志。
+- **[BizTrack](https://github.com/OrigamiW/biztrack-contributions/blob/main/README.zh-CN.md)** · 我在团队项目中改进了商品与订单匹配、销量重算和键盘操作。独立演示展示了这四个合并请求中的核心逻辑。
+- **[格筛算法](https://github.com/OrigamiW/lattice-svp/blob/main/README.zh-CN.md)** · 分析 Python 和 C++ 实现的性能，研究用强化学习优化搜索。在 50 维实验中，搜索步数减少了 17%，每轮耗时减少了 13%。
+- **[读者资料模块](https://github.com/OrigamiW/reader-profile/blob/main/README.zh-CN.md)** · 我参与了在线阅读追踪系统的用户资料模块开发。独立版本用 Spring Boot 重新实现了资料编辑、实时预览和会话隔离。
+- **[统计计算](https://github.com/OrigamiW/stat605-portfolio/blob/main/README.zh-CN.md)** · 我用 R 匹配星系光谱，用 HTCondor 并行搜索 2,459 个数据包，并用 Slurm 分析 22 年的航班起飞延误。
