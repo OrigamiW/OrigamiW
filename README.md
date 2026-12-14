@@ -1,6 +1,6 @@
 # Yongrun Huang
 
-I’m an M.S. student in Statistics at the University of Wisconsin–Madison. I study how machine learning can turn physiological signals into real-time feedback. My current interests include neural decoding and generative models for time series.
+I’m an M.S. student in Statistics (Statistics and Data Science option) at the University of Wisconsin–Madison. I study how machine learning can turn physiological signals into real-time feedback. My current interests include neural decoding and generative models for time series.
 
 [LinkedIn](https://www.linkedin.com/in/yongrun-huang-39934744b/) · [ORCID](https://orcid.org/0009-0008-1325-4954) · [Simplified Chinese](https://github.com/OrigamiW/OrigamiW/blob/main/README.zh-CN.md)
 

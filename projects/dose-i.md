@@ -24,6 +24,8 @@ The primary score measures absolute error in the predicted MOAA/S level. Within 
 
 ## What the validation results showed
 
-I used five-fold cross-validation on 1,324 episodes from 169 recordings, keeping all episodes from a recording in the same fold. I repeated training across different splits and random seeds to see how consistently the added features helped.
+I ran five-fold cross-validation on 1,324 episodes from 169 recordings, keeping each recording in a single fold. I retrained the three models under a common protocol and pooled the predictions from all five folds for each run. Both extensions had lower MAE than the retrained baseline in all 46 runs. On the final test set, the third submission reduced MAE by 0.0074 relative to the second but still scored 0.0053 above the first.
 
-Both extensions reduced error in local validation. On the hidden final test set, the third model reduced MAE by 0.0074 relative to the second but still scored 0.0053 above the first.
+I compared the second and third models episode by episode. In six runs grouped by recording ID or signal features, about **58% of the reduction in MAE** came from raising zero-dose predictions across the boundary between levels 3 and 4 or between 4 and 5. The two submissions differed on 21 of the 400 test episodes. **Only one** showed that kind of increase, from 4 to 5.
+
+I think the local rankings were so consistent in part because every run scored the same 169 recordings. Even as the splits changed, the models could keep correcting the same underestimates. On new recordings, they may have fewer opportunities to make those corrections.
