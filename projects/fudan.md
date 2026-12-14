@@ -1,21 +1,17 @@
 [← Yongrun Huang](../README.md) · [Simplified Chinese](fudan.zh-CN.md)
 
-# Prioritizing genetic variants for research review
+# Ranking genetic variants
 
 **AI Engineer Intern · Institute of Engineering and Applied Technology, Fudan University** · July–October 2025
 
-I led the development of a research prototype that let reviewers see a genetic variant’s priority ranking alongside published evidence about the associated genes and drugs.
+I led the development of a prototype that helps researchers decide which genetic variants to review first. The ranked list shows related genes, drugs and publications alongside the candidates.
 
 ## What I built
 
-| Research question | My work |
-| --- | --- |
-| Which variants should a researcher review first? | I built the data processing and ranking pipeline. It combined sequence features from Evo2 with an XGBoost model that ranked candidate variants. |
-| What would it take to run the models on available GPUs? | I fine-tuned Evo2-1B and Evo2-7B with LoRA in PyTorch, measured GPU memory use and estimated compute requirements across training configurations. |
-| What evidence is available for a candidate? | I connected a biomedical knowledge graph to a literature retrieval system. The prototype brought drug–gene relationships and supporting sources together for review. |
+- **Variant ranking.** I built a data pipeline that extracts sequence features with Evo2 and ranks candidate variants with XGBoost.
+- **Model fine-tuning.** I used LoRA in PyTorch to fine-tune the 1B and 7B versions of Evo2. I measured GPU memory use and estimated compute needs for each training configuration.
+- **Literature search.** I connected a biomedical knowledge graph to the search system so researchers could trace drug–gene relationships back to the papers that reported them.
 
 ## Internal evaluation
 
-I checked the ranked list against six key mutations defined in advance for one retrospective case. **Three of the six appeared among the high-priority candidates.**
-
-The team used this result for exploratory research. The prototype had no clinical validation or role in medical decisions.
+I checked the rankings against six key mutations identified in advance for one retrospective case. The prototype flagged **three of the six** as high priority.

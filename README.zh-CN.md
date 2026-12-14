@@ -8,29 +8,29 @@
 
 ### [复旦大学 · AI 工程实习](projects/fudan.zh-CN.md)
 
-我负责设计和实现遗传变异优先级排序原型，用 Evo2 和 XGBoost 对候选变异进行排序，并通过知识图谱和文献检索展示相关研究依据。我还用 LoRA 微调了 Evo2 的 1B 和 7B 模型，测量不同训练配置的显存占用。在单个回顾性案例的内部评估中，预先指定的 6 个关键突变里有 **3 个进入高优先级组**。这项探索性评估未涉及临床验证或医疗决策。
+我主导开发了一套原型系统，用 Evo2 和 XGBoost 对遗传变异排序，并列出相关基因、药物和文献。在一个回顾性案例中，预先选定的 6 个关键突变有 **3 个被列为高优先级**。
 
 ### [DOSE-I · ICASSP 2027 信号处理挑战赛](projects/dose-i.zh-CN.md)
 
-我开发了一个两阶段模型，预测患者约一分钟后的反应水平。第一阶段采用条件流匹配（Conditional Flow Matching），根据过去 30 秒的处理后脑电信号（pEEG）和九项给药特征，生成多条可能的未来脑电轨迹。第二阶段用双向门控循环单元（BiGRU）根据这些轨迹预测患者在五级 MOAA/S 量表上的评分及其变化方向。
+我开发了一个两阶段模型，预测患者约一分钟后对外界刺激的反应。第一步用条件流匹配，根据过去 30 秒的脑电信号和 9 项给药特征模拟未来的脑电变化。第二步用双向门控循环单元（BiGRU）预测反应等级和变化方向。
 
-在后两次提交中，我陆续加入药代动力学特征、路径签名以及原始脑电和脉搏波信息，并通过多轮五折交叉验证评估这些改动。三次提交中，首次提交的模型在最终测试集上误差最低，**按记录平衡的平均绝对误差（MAE）为 0.6863**。
+三次提交中，第一版在最终测试中的误差最低，**按记录平衡的平均绝对误差（MAE）为 0.6863**。
 
 ### [SteadyStrike · 实时生物反馈系统](projects/steadystrike.zh-CN.md)
 
-我用 Python 处理腕带采集的皮肤电活动和皮肤温度，每秒更新 4 次状态估计，驱动 Unity 调整画面、声音和任务节奏。35 名参与者分别体验了固定辅助、生物反馈、生物反馈加简短提示三种条件。**27 人最喜欢带提示的生物反馈，28 人认为它最能提供帮助。**
+我开发了一款 Unity 游戏，根据腕带采集的皮肤电信号和皮肤温度，实时调整画面、声音和节奏。35 名玩家体验了三种模式，其中 **27 人最喜欢带教练提示的生物反馈模式**，28 人认为这种模式最能提供支持。
 
 ## [论文与研究分工](projects/affective-computing.zh-CN.md)
 
 | 项目 | 我完成的工作 | 论文与代码 |
 | --- | --- | --- |
-| Phy-FusionNet | 参与模型设计，实现记忆模块、频率感知注意力和多模态融合。 | [IEEE TAFFC](https://doi.org/10.1109/TAFFC.2025.3609046) · [代码](https://github.com/AffectiveComputingXJTLU/Phy-FusionNet) |
-| 多语言情绪分类 | 用 LoRA 微调 XLM-RoBERTa，完成注意力池化、消融实验和错误分析。 | [IEEE ICAIE](https://doi.org/10.1109/ICAIE64856.2025.11158599) |
-| EmoMA-Net | 实现卷积、注意力和循环网络的核心模块，在 WESAD 上评估生理信号分类效果。 | [ACM ICBDE](https://doi.org/10.1145/3704289.3704303) · [代码](https://github.com/XJTLUSURF20240123/EmoMA-Net) |
+| Phy-FusionNet | 参与模型设计，实现记忆、频率感知注意力和多模态融合模块。 | [IEEE TAFFC](https://doi.org/10.1109/TAFFC.2025.3609046) · [代码](https://github.com/AffectiveComputingXJTLU/Phy-FusionNet) |
+| 多语言情绪分类 | 用 LoRA 微调 XLM-RoBERTa，实现注意力池化，开展消融实验和错误分析。 | [IEEE ICAIE](https://doi.org/10.1109/ICAIE64856.2025.11158599) |
+| EmoMA-Net | 实现卷积、注意力和 LSTM 模块，在 WESAD 数据集上评估情绪识别效果。 | [ACM ICBDE](https://doi.org/10.1145/3704289.3704303) · [代码](https://github.com/XJTLUSURF20240123/EmoMA-Net) |
 
 ## 工程与算法
 
-- **[BizTrack](https://github.com/OrigamiW/biztrack-contributions/blob/main/README.zh-CN.md)** · 我在团队项目中改进了商品与订单匹配、销量重算和键盘操作。独立演示展示了这四个合并请求中的核心逻辑。
-- **[格筛算法](https://github.com/OrigamiW/lattice-svp/blob/main/README.zh-CN.md)** · 分析 Python 和 C++ 实现的性能，研究用强化学习优化搜索。在 50 维实验中，搜索步数减少了 17%，每轮耗时减少了 13%。
-- **[读者资料模块](https://github.com/OrigamiW/reader-profile/blob/main/README.zh-CN.md)** · 我参与了在线阅读追踪系统的用户资料模块开发。独立版本用 Spring Boot 重新实现了资料编辑、实时预览和会话隔离。
-- **[统计计算](https://github.com/OrigamiW/stat605-portfolio/blob/main/README.zh-CN.md)** · 我用 R 匹配星系光谱，用 HTCondor 并行搜索 2,459 个数据包，并用 Slurm 分析 22 年的航班起飞延误。
+- **[BizTrack](https://github.com/OrigamiW/biztrack-contributions/blob/main/README.zh-CN.md)** · 我在团队项目中改进了订单与商品的匹配、销量重算和键盘操作。我把团队采纳的 4 项改动做成了独立的订单账本演示。
+- **[格筛算法](https://github.com/OrigamiW/lattice-svp/blob/main/README.zh-CN.md)** · 我分析了 Python 和 C++ 实现的性能，并用强化学习选择下一步要处理的格基区块。在 50 维实验中，搜索步数减少了 17%，每轮耗时减少了 13%。
+- **[读者资料模块](https://github.com/OrigamiW/reader-profile/blob/main/README.zh-CN.md)** · 我参与开发了在线阅读追踪系统的用户资料模块。后来我用 Spring Boot 重写了一个可独立运行的编辑器，支持实时预览，并为每个浏览器会话单独保存资料。
+- **[统计计算](https://github.com/OrigamiW/stat605-portfolio/blob/main/README.zh-CN.md)** · 我用 R 匹配星系光谱，通过 HTCondor 并行搜索 2,459 个数据包。我还用 Slurm 分析了 22 年的航班起飞延误数据。

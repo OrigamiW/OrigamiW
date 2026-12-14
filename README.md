@@ -8,29 +8,29 @@ I’m an M.S. student in Statistics (Statistics and Data Science option) at the 
 
 ### [Biomedical AI at Fudan University](https://github.com/OrigamiW/OrigamiW/blob/main/projects/fudan.md)
 
-As an AI engineering intern, I led development of a prototype that ranked genetic variants with Evo2 and XGBoost and linked candidates to published evidence. In an internal review of one retrospective case, it ranked **3 of 6 predefined key mutations** as high priority.
+As an AI engineering intern, I led the development of a prototype that ranks genetic variants with Evo2 and XGBoost. Researchers can review each candidate alongside related genes, drugs and publications. In one retrospective case, the prototype flagged **3 of 6 predefined key mutations** as high priority.
 
 ### [DOSE-I · ICASSP 2027 Grand Challenge](https://github.com/OrigamiW/OrigamiW/blob/main/projects/dose-i.md)
 
-I built a two-stage model to forecast patient responsiveness about a minute ahead. I used conditional flow matching to generate future signal trajectories from 30 seconds of processed EEG and nine dosing features. A bidirectional GRU (BiGRU) used these trajectories to predict the patient’s score on the five-point MOAA/S scale and the direction of change.
+I built a two-stage model to predict how a patient would respond to stimuli about a minute later. Given 30 seconds of processed EEG and nine dosing features, a conditional flow matching model simulated future EEG signals. A bidirectional GRU (BiGRU) then predicted the patient’s response level and direction of change.
 
-In two follow-up submissions, I added pharmacokinetic features, path signatures and information from raw EEG and pulse waveforms. I evaluated these changes with repeated five-fold cross-validation. My first submission scored best on the final test set, with a **recording-balanced MAE of 0.6863**.
+My first submission had the lowest error of the three on the final test set, with a **recording-balanced mean absolute error (MAE) of 0.6863**.
 
 ### [SteadyStrike · Real-time biofeedback](https://github.com/OrigamiW/OrigamiW/blob/main/projects/steadystrike.md)
 
-I built a Unity game that adjusts its sound, visuals and pacing in response to wrist sensor signals. Each of 35 participants tried three forms of support. **27 preferred biofeedback with brief coaching**, and 28 rated it the most supportive.
+I built a Unity game that adjusts its visuals, sound and pacing in response to signals from a wristband. Each of the 35 players tried three modes. **27 preferred biofeedback with brief coaching**, and 28 rated it the most supportive.
 
 ## [Publications and research contributions](https://github.com/OrigamiW/OrigamiW/blob/main/projects/affective-computing.md)
 
 | Project | My work | Paper and code |
 | --- | --- | --- |
-| Phy-FusionNet | Implemented the memory, frequency-aware attention and multimodal fusion modules for physiological signals. | [IEEE TAFFC](https://doi.org/10.1109/TAFFC.2025.3609046) · [Code](https://github.com/AffectiveComputingXJTLU/Phy-FusionNet) |
-| Multilingual emotion classification | Adapted XLM-RoBERTa with LoRA and evaluated attention pooling. | [IEEE ICAIE](https://doi.org/10.1109/ICAIE64856.2025.11158599) |
-| EmoMA-Net | Implemented and evaluated a convolutional and recurrent model for wearable sensor data. | [ACM ICBDE](https://doi.org/10.1145/3704289.3704303) · [Code](https://github.com/XJTLUSURF20240123/EmoMA-Net) |
+| Phy-FusionNet | Co-designed the model and implemented its memory, frequency-aware attention and multimodal fusion modules. | [IEEE TAFFC](https://doi.org/10.1109/TAFFC.2025.3609046) · [Code](https://github.com/AffectiveComputingXJTLU/Phy-FusionNet) |
+| Multilingual emotion classification | Fine-tuned XLM-RoBERTa with LoRA, implemented attention pooling and evaluated the model through ablation studies and error analysis. | [IEEE ICAIE](https://doi.org/10.1109/ICAIE64856.2025.11158599) |
+| EmoMA-Net | Implemented convolution, attention and LSTM modules and evaluated emotion recognition on WESAD. | [ACM ICBDE](https://doi.org/10.1145/3704289.3704303) · [Code](https://github.com/XJTLUSURF20240123/EmoMA-Net) |
 
 ## Engineering and algorithms
 
-- **[BizTrack](https://github.com/OrigamiW/biztrack-contributions)** · I improved product matching, sales totals and keyboard navigation in a team inventory app. The standalone ledger demonstrates the changes from my four merged pull requests.
-- **[Lattice sieving](https://github.com/OrigamiW/lattice-svp)** · I profiled Python and C++ code and tested a reinforcement learning approach. In 50-dimensional experiments, the learned policy reduced search steps by 17% and runtime per round by 13%.
-- **[Reader Profile](https://github.com/OrigamiW/reader-profile)** · I co-developed the user profile module for Online Reading Tracker. The standalone Spring Boot demo reimplements profile editing with a live preview and separate browser sessions.
-- **[Statistical computing](https://github.com/OrigamiW/stat605-portfolio)** · I matched galaxy spectra in R, distributed a search across 2,459 archives with HTCondor and used Slurm to analyze 22 years of flight delays.
+- **[BizTrack](https://github.com/OrigamiW/biztrack-contributions)** · I built a standalone ledger to demonstrate the changes from my four merged pull requests in a team inventory app. It matches past orders to products, recalculates units sold and supports keyboard navigation.
+- **[Lattice sieving](https://github.com/OrigamiW/lattice-svp)** · I profiled Python and C++ implementations and used reinforcement learning to choose which block of lattice basis vectors to reduce next. In 50 dimensions, search steps fell by 17% and runtime per round by 13%.
+- **[Reader Profile](https://github.com/OrigamiW/reader-profile)** · I co-developed the profile module for Online Reading Tracker. I then built a standalone editor in Spring Boot with live previews and separate profiles for each browser session.
+- **[Statistical computing](https://github.com/OrigamiW/stat605-portfolio)** · I matched galaxy spectra in R and used HTCondor to search 2,459 archives in parallel. I also used Slurm to analyze 22 years of flight departure delays.

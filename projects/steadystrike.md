@@ -4,26 +4,26 @@
 
 **Undergraduate thesis · Xi’an Jiaotong–Liverpool University · 2025–2026**
 
-When a task gets stressful, would players prefer the game to adjust quietly or give them a brief prompt as well? I built a Unity game that could do both and ran a study with 35 participants.
+I built a Unity game that adjusts its visuals, sound and pacing in response to the player’s physiological signals. I wanted to know whether players would also welcome brief coaching prompts as they played.
 
 ## From a wrist sensor to a change on screen
 
-A wrist-worn EmotiBit streamed electrodermal activity and skin temperature to Python. Every quarter second, a random forest estimated arousal and valence from the previous eight seconds of signals. The Python process sent session-relative control values to Unity over UDP at 20 Hz.
+An EmotiBit wristband streamed measurements of electrodermal activity and skin temperature to Python. Two random forests used the last eight seconds of data to estimate arousal (how calm or excited the player felt) and valence (how positive or negative they felt).
 
-Unity used those values to adjust visuals, sound and pacing. In the coaching condition, a change in the player’s estimated state could also trigger a short prompt.
+The models produced estimates up to four times a second. I scaled and smoothed the estimates using each player’s recent readings, then sent control signals to Unity over UDP at 20 Hz. The game used them to adjust lighting, field of view, sound and pacing.
 
 ## What players experienced
 
-Each participant completed the same 90-second task under all three conditions. I collected a questionnaire after each round and conducted brief interviews.
+Each of the 35 players tried all three modes on the same 90-second task, for a total of 105 rounds. Players filled out a questionnaire after each round. I also conducted brief interviews.
 
-| Condition | Support during the task |
+| Mode | How the game responded |
 | --- | --- |
-| Fixed | The game used the same support settings throughout the round. |
-| Biofeedback | The game adapted visuals, audio and pacing to the player’s signals. |
-| Biofeedback + coaching | The game also provided brief prompts when the player’s state met the trigger criteria. |
+| Fixed | The game kept its support settings constant. |
+| Biofeedback | The game adjusted visuals, sound and pacing to the player’s signals. |
+| Biofeedback + coaching | The game also offered brief prompts based on changes in the player’s state. |
+
+I reviewed all 105 game logs. The game delivered prompts in 33 of the 35 rounds with coaching enabled.
 
 ## What players chose
 
 ![27 of 35 preferred biofeedback plus coaching overall and 28 of 35 rated it most supportive.](../assets/steadystrike-results.svg)
-
-I checked all 105 Unity logs against the assigned conditions. **Two of the 35 coaching rounds recorded no prompts.** The preference counts describe the coaching condition as a whole, including rounds in which players may have received only the adaptive cues.
