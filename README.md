@@ -10,15 +10,15 @@ I’m an M.S. student in Statistics at the University of Wisconsin–Madison. I 
 
 As an AI engineering intern, I led development of a prototype that ranked genetic variants with Evo2 and XGBoost and linked candidates to published evidence. In an internal review of one retrospective case, it ranked **3 of 6 predefined key mutations** as high priority.
 
+### [DOSE-I · ICASSP 2027 Grand Challenge](https://github.com/OrigamiW/OrigamiW/blob/main/projects/dose-i.md)
+
+I built a two-stage model to forecast patient responsiveness about a minute ahead. I used conditional flow matching to generate future signal trajectories from 30 seconds of processed EEG and nine dosing features. A bidirectional GRU (BiGRU) used these trajectories to predict the patient’s score on the five-point MOAA/S scale and the direction of change.
+
+In two follow-up submissions, I added pharmacokinetic features, path signatures and information from raw EEG and pulse waveforms. I evaluated these changes with repeated five-fold cross-validation. My first submission scored best on the final test set, with a **recording-balanced MAE of 0.6863**.
+
 ### [SteadyStrike · Real-time biofeedback](https://github.com/OrigamiW/OrigamiW/blob/main/projects/steadystrike.md)
 
 I built a Unity game that adjusts its sound, visuals and pacing in response to wrist sensor signals. Each of 35 participants tried three forms of support. **27 preferred biofeedback with brief coaching**, and 28 rated it the most supportive.
-
-### [Flow matching on Two Moons and MNIST](https://github.com/OrigamiW/flow-matching)
-
-How does the choice of training pairs affect what a generative model learns? I tested random pairing, Hungarian assignment and Sinkhorn sampling. On Two Moons, optimal transport reduced the mean squared distance between paired points by **84.9%**.
-
-[![Gaussian noise, generated samples from two pairing methods, and the Two Moons target distribution](assets/two_moons.png)](https://github.com/OrigamiW/flow-matching#two-moons)
 
 ## [Publications and research contributions](https://github.com/OrigamiW/OrigamiW/blob/main/projects/affective-computing.md)
 
@@ -30,7 +30,6 @@ How does the choice of training pairs affect what a generative model learns? I t
 
 ## Engineering and algorithms
 
-- **DOSE-I · Processed EEG** · I evaluated time-series models on a five-level prediction task and analyzed which response levels the models confused most often.
 - **[BizTrack](https://github.com/OrigamiW/biztrack)** · I linked orders to products, corrected dashboard totals and added keyboard controls and regression tests to a team inventory app.
 - **Lattice sieving** · I profiled Python and C++ code and tested a reinforcement learning approach. In 50-dimensional experiments, the learned policy reduced search steps by 17% and runtime per round by 13%.
 - **Online Reading Tracker** · A Spring Boot and MySQL project with JWT authentication, access controls and activity logging.
