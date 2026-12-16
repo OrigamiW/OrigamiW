@@ -32,5 +32,5 @@
 
 - **[BizTrack](https://github.com/OrigamiW/biztrack-contributions/blob/main/README.zh-CN.md)** · 我在团队项目中改进了订单与商品的匹配、销量重算和键盘操作。我把团队采纳的 4 项改动做成了独立的订单账本演示。
 - **[格筛算法](https://github.com/OrigamiW/lattice-svp/blob/main/README.zh-CN.md)** · 我分析了 Python 和 C++ 实现的性能，并用强化学习选择下一步要处理的格基区块。在 50 维实验中，搜索步数减少了 17%，每轮耗时减少了 13%。
-- **[读者资料模块](https://github.com/OrigamiW/reader-profile/blob/main/README.zh-CN.md)** · 我参与开发了在线阅读追踪系统的用户资料模块。后来我用 Spring Boot 重写了一个可独立运行的编辑器，支持实时预览，并为每个浏览器会话单独保存资料。
+- **[读者资料模块](https://github.com/OrigamiW/reader-profile/blob/main/README.zh-CN.md)** · 我在 ReadQuest 团队中负责个人资料模块，开发了读者和管理员的资料页，并参与实现头像上传、资料编辑和密码修改的 Spring MVC 接口。
 - **[统计计算](https://github.com/OrigamiW/stat605-portfolio/blob/main/README.zh-CN.md)** · 我用 R 匹配星系光谱，通过 HTCondor 并行搜索 2,459 个数据包。我还用 Slurm 分析了 22 年的航班起飞延误数据。
