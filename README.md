@@ -30,7 +30,7 @@ I built a Unity game that adjusts its visuals, sound and pacing in response to s
 
 ## Engineering and algorithms
 
-- **[BizTrack](https://github.com/OrigamiW/biztrack-contributions)** · I built a standalone ledger to demonstrate the changes from my four merged pull requests in a team inventory app. It matches past orders to products, recalculates units sold and supports keyboard navigation.
+- **[BizTrack](https://github.com/OrigamiW/biztrack-contributions)** · In four merged pull requests, I fixed how older orders match products, recalculated units sold when orders changed and added keyboard sorting and focus management.
 - **[Lattice sieving](https://github.com/OrigamiW/lattice-svp)** · I profiled Python and C++ implementations and used reinforcement learning to choose which block of lattice basis vectors to reduce next. In 50 dimensions, search steps fell by 17% and runtime per round by 13%.
 - **[Reader Profile](https://github.com/OrigamiW/reader-profile)** · I was responsible for user profiles in ReadQuest. I built the reader and administrator profile pages and worked on the Spring MVC endpoints for avatar uploads, profile edits and password changes.
 - **[Statistical computing](https://github.com/OrigamiW/stat605-portfolio)** · I matched galaxy spectra in R and used HTCondor to search 2,459 archives in parallel. I also used Slurm to analyze 22 years of flight departure delays.
